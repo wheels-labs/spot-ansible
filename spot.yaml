@@ -10,9 +10,9 @@ spec:
   recipes:
     kvm:
       vms:
-        - {name: control, vm: ansible@v0.0.1}
+        - {name: control, vm: wheels-labs/ansible:v0.0.2}
 
         # The nodes let control in. Without the session's SSH key they can't log in to each other
         # or to control: they're there to be worked on, not to work on others.
-        - {name: node1, vm: ubuntu-26.04@v0.1.1, cpu: 1, memory: 1Gi, ssh_key: false}
-        - {name: node2, vm: ubuntu-26.04@v0.1.1, cpu: 1, memory: 1Gi, ssh_key: false}
+        - {name: node1, vm: wheels-labs/ubuntu-26.04:v0.1.2, cpu: 1, memory: 1Gi, ssh_key: false}
+        - {name: node2, vm: wheels-labs/ubuntu-26.04:v0.1.2, cpu: 1, memory: 1Gi, ssh_key: false}
